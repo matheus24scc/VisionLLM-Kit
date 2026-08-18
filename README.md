@@ -216,3 +216,12 @@ VisionLLM‑Kit is licensed under the [Apache License 2.0](LICENSE).
 *Note: This README is a living document. For the most up‑to‑date information, please refer to the [documentation](./docs) directory or the project wiki.*
 
 **VisionLLM‑Kit** — Build the future of multimodal AI, one adapter at a time. 🚀
+
+## Status (checkup 2026-08-18)
+> Revisado na campanha de repo-checkup. Relatorio completo: `~/repo-checkup/reports/VisionLLM-Kit.md` (local do mantenedor, nao no repo).
+- **Build/Install**: scaffold/referencia sem build (sem package.json / pyproject.toml / go.mod)
+- **Smoke test**: N/A (repo sem codigo-fonte para executar)
+- **Para rodar de ponta-a-ponta precisa de**: nenhum servico externo
+- **Inconsistencias conhecidas (README vs codigo)**: nenhuma
+- **Seguranca**: sem vulns altas remediadas automaticamente
+- **Estado resumido**: scaffold/referencia sem aplicacao para rodar — repo ainda nao possui codigo-fonte real (so documentacao/community)
