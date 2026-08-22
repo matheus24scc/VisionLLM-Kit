@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "VisionLLM-Kit"
+version = "0.1.0"
+description = "VisionLLM-Kit (zero-dep)"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+VisionLLM-Kit = "visionllm_kit.cli:main"
+
+[tool.setuptools]
+packages = ["visionllm_kit"]
